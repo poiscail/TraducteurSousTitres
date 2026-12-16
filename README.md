@@ -1,4 +1,6 @@
-# Traducteur de sous-titres
+<img src="logo.png" alt="" width="96">
+
+# Babel
 
 Traduit des sous-titres `.srt`, `.vtt` ou `.ass` (ou ceux d'une vidéo `.mkv`/`.mp4`) vers une ou plusieurs
 langues en gardant exactement les numéros et les timings.

@@ -222,7 +222,7 @@ def interface(fichiers=()):
     except ImportError:
         DND_FILES, fen = None, tk.Tk()
 
-    fen.title(f"Traducteur de sous-titres {VERSION}")
+    fen.title(f"Babel {VERSION}")
     icone = Path(__file__).with_name("icone.ico")
     if icone.exists():
         fen.iconbitmap(icone)

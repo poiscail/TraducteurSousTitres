@@ -4,7 +4,7 @@
 
 [Setup]
 AppId={{6B2E4C1A-7F3D-4E8B-9A21-5C0D3F8E7B42}
-AppName=Traducteur de sous-titres
+AppName=Babel
 AppVersion={#Version}
 AppPublisher=poiscail
 AppPublisherURL=https://github.com/poiscail/TraducteurSousTitres
@@ -32,9 +32,9 @@ Name: "clicdroit"; Description: "Ajouter « Traduire les sous-titres » au clic 
 Source: "dist\TraducteurSousTitres.exe"; DestDir: "{app}"; Flags: ignoreversion
 
 [Icons]
-Name: "{group}\Traducteur de sous-titres"; Filename: "{app}\TraducteurSousTitres.exe"
+Name: "{group}\Babel"; Filename: "{app}\TraducteurSousTitres.exe"
 Name: "{group}\Désinstaller"; Filename: "{uninstallexe}"
-Name: "{autodesktop}\Traducteur de sous-titres"; Filename: "{app}\TraducteurSousTitres.exe"; Tasks: bureau
+Name: "{autodesktop}\Babel"; Filename: "{app}\TraducteurSousTitres.exe"; Tasks: bureau
 
 [Run]
 Filename: "{app}\TraducteurSousTitres.exe"; Parameters: "--installer-menu"; Flags: runhidden; Tasks: clicdroit
